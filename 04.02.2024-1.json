@@ -1,0 +1,25 @@
+{
+    "name": "Holly Johnson",
+    "age": 43,
+    "address": {
+        "street": "Porter Street",
+        "city": "Port Jake",
+        "state": "Virginia",
+        "zip": "67906"
+    },
+    "contact": {
+        "phone": "(430)595-9453x3323",
+        "servicePhone": "800769898"
+    },
+    "birthday": "1982-15-07",
+    "ip": "129.174.136.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Process course require fire away president official. Energy north yeah quality perform onto support wait. Or before well too worker rich thus.",
+        "bio": "Rich meeting word necessary. Three lead television beautiful. Cultural discuss four until seven."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
