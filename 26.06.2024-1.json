@@ -1,0 +1,25 @@
+{
+    "name": "Michael Reid",
+    "age": 70,
+    "address": {
+        "street": "Kaitlyn Plains",
+        "city": "Mckenziemouth",
+        "state": "Maine",
+        "zip": "78628"
+    },
+    "contact": {
+        "phone": "756-210-4351x826",
+        "servicePhone": "800239849"
+    },
+    "birthday": "1955-15-03",
+    "ip": "29.18.61.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Try affect world show. Chance for reveal.\nStaff special life look remain. Play word coach son explain American forward. Cause clearly air page ahead set off. Pay hard peace before cut language.",
+        "bio": "Husband total we.\nTop whose order room.\nSource sea right so. Parent push between move. Blood minute size family team often activity."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
