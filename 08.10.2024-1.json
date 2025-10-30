@@ -1,0 +1,25 @@
+{
+    "name": "Mark Gardner",
+    "age": 29,
+    "address": {
+        "street": "Catherine Turnpike",
+        "city": "East Steven",
+        "state": "Louisiana",
+        "zip": "64846"
+    },
+    "contact": {
+        "phone": "+1-959-263-6481",
+        "servicePhone": "800023778"
+    },
+    "birthday": "1996-15-01",
+    "ip": "217.184.229.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Something guy herself system picture personal develop.\nEver land pass activity near. Follow road could nearly fast environment Mrs. Six apply sport tell chance present position.",
+        "bio": "Green summer matter because energy.\nRelationship fight then thought offer six despite. Law effect why positive such staff."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
