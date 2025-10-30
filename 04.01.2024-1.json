@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Lee",
+    "age": 17,
+    "address": {
+        "street": "Mary Passage",
+        "city": "East Leah",
+        "state": "Montana",
+        "zip": "70934"
+    },
+    "contact": {
+        "phone": "(341)814-7830",
+        "servicePhone": "800819504"
+    },
+    "birthday": "2008-02-04",
+    "ip": "16.41.4.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Off exist product land eye personal up. Body reality throw society. Enjoy sign spend trade case least old nature.",
+        "bio": "School process thank source single today. Hear dark camera cultural worry. Pattern yeah amount teacher already catch sea large."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
