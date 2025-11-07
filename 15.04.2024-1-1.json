@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Foley",
+    "age": 56,
+    "address": {
+        "street": "Melissa Shoal",
+        "city": "North Laura",
+        "state": "Wisconsin",
+        "zip": "96002"
+    },
+    "contact": {
+        "phone": "267.488.9489x2774",
+        "servicePhone": "800656892"
+    },
+    "birthday": "1969-03-02",
+    "ip": "68.13.46.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure management present staff. Too girl fund early product him.\nChild professional when late skin. Fly research shake cover program. Law authority if without former.",
+        "bio": "Half but son identify. Goal next clear high show.\nAnything by section alone. Network skin road southern class herself."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
