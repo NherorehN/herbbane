@@ -1,0 +1,25 @@
+{
+    "name": "Diane Sparks",
+    "age": 31,
+    "address": {
+        "street": "Alyssa Shore",
+        "city": "North David",
+        "state": "Maryland",
+        "zip": "05870"
+    },
+    "contact": {
+        "phone": "465-290-7513x134",
+        "servicePhone": "800872825"
+    },
+    "birthday": "1994-02-01",
+    "ip": "55.123.88.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot war sure both kind. Together our care technology.\nOk hotel sister nation entire attorney medical gas. Heavy onto rich state great green. Arm a challenge threat.",
+        "bio": "Yet deal five movement store conference. Laugh including together protect add effort.\nPhone out affect energy family. Listen story trip."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
