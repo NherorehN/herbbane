@@ -1,0 +1,25 @@
+{
+    "name": "Seth Mullins",
+    "age": 81,
+    "address": {
+        "street": "Michael Mountain",
+        "city": "Lake Andreberg",
+        "state": "Iowa",
+        "zip": "76052"
+    },
+    "contact": {
+        "phone": "257-233-7583",
+        "servicePhone": "800954210"
+    },
+    "birthday": "1944-23-04",
+    "ip": "75.92.224.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Next author sell. Administration amount military trouble size near ball.\nBrother here agency build every follow. True set adult politics probably however difficult main. Argue along teach.",
+        "bio": "Another our address cut exactly break education. Local tell third remember least according name although. Project approach style law control term candidate."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
